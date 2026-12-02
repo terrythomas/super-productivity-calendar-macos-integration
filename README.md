@@ -1,6 +1,6 @@
 # Super Productivity + Apple Calendar (macOS)
 
-Shows your Apple Calendar events in [Super Productivity](https://super-productivity.com/) without signing in to Google or any other cloud account from a third-party app.
+If your calendar is in Apple Calendar and you can't use Super Productivity's usual calendar integrations, this is a workaround. It shows your Apple Calendar events in [Super Productivity](https://super-productivity.com/).
 
 A small Swift program reads Apple Calendar through EventKit and writes a local `.ics` file every 5 minutes. Super Productivity's built-in **Calendar (iCal)** provider reads that file through a `file://` URL.
 
