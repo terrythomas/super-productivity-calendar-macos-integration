@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!-- Embedded into the binary so macOS can show the Calendars permission prompt for a bare CLI tool. -->
+<plist version="1.0">
+<dict>
+  <key>CFBundleIdentifier</key>
+  <string>local.sp-calendar-export</string>
+  <key>CFBundleName</key>
+  <string>sp-calendar-export</string>
+  <key>NSCalendarsFullAccessUsageDescription</key>
+  <string>Exports your calendar events to a local .ics file for Super Productivity.</string>
+  <key>NSCalendarsUsageDescription</key>
+  <string>Exports your calendar events to a local .ics file for Super Productivity.</string>
+</dict>
+</plist>
